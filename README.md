@@ -27,4 +27,4 @@ To get the latest version of the tool, please visit the official releases page:
 👉 **[Download HUNGER-Cheat-ESP-Loot-Radar](../../releases)**
 
 Make sure to use the free 7-day key provided above to activate your access upon the first launch.
-                    
+                     
